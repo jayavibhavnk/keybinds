@@ -1,0 +1,1294 @@
+{
+  "1906878197": {
+    "account_id": "1906878197",
+    "username": "yellowmay2020",
+    "slots": {
+      "slot0": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot1": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot2": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot3": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      }
+    }
+  },
+  "425351635": {
+    "account_id": "425351635",
+    "username": "elah",
+    "slots": {
+      "slot0": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": "MWHEELUP",
+            "custom": true
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "ALT",
+            "bind2": null,
+            "custom": true
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": true
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot1": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot2": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      },
+      "slot3": {
+        "keybinds": {
+          "+forward": {
+            "label": "Move Forward",
+            "bind1": "W",
+            "bind2": null,
+            "custom": false
+          },
+          "+back": {
+            "label": "Move Backward",
+            "bind1": "S",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveleft": {
+            "label": "Strafe Left",
+            "bind1": "A",
+            "bind2": null,
+            "custom": false
+          },
+          "+moveright": {
+            "label": "Strafe Right",
+            "bind1": "D",
+            "bind2": null,
+            "custom": false
+          },
+          "+jump": {
+            "label": "Jump",
+            "bind1": "SPACE",
+            "bind2": null,
+            "custom": false
+          },
+          "+duck": {
+            "label": "Crouch",
+            "bind1": "CTRL",
+            "bind2": null,
+            "custom": false
+          },
+          "+sprint": {
+            "label": "Walk (hold)",
+            "bind1": "SHIFT",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack": {
+            "label": "Primary Fire",
+            "bind1": "MOUSE1",
+            "bind2": null,
+            "custom": false
+          },
+          "+attack2": {
+            "label": "Secondary Fire / Scope",
+            "bind1": "MOUSE2",
+            "bind2": null,
+            "custom": false
+          },
+          "+reload": {
+            "label": "Reload",
+            "bind1": "R",
+            "bind2": null,
+            "custom": false
+          },
+          "+use": {
+            "label": "Use / Plant Bomb",
+            "bind1": "E",
+            "bind2": null,
+            "custom": false
+          },
+          "drop": {
+            "label": "Drop Weapon",
+            "bind1": "G",
+            "bind2": null,
+            "custom": false
+          },
+          "lastinv": {
+            "label": "Last Weapon Used",
+            "bind1": "Q",
+            "bind2": null,
+            "custom": false
+          },
+          "slot1": {
+            "label": "Primary Weapon",
+            "bind1": "1",
+            "bind2": null,
+            "custom": false
+          },
+          "slot2": {
+            "label": "Secondary Weapon",
+            "bind1": "2",
+            "bind2": null,
+            "custom": false
+          },
+          "slot3": {
+            "label": "Knife",
+            "bind1": "3",
+            "bind2": null,
+            "custom": false
+          },
+          "slot4": {
+            "label": "Grenade",
+            "bind1": "4",
+            "bind2": null,
+            "custom": false
+          },
+          "slot5": {
+            "label": "C4 / Bomb",
+            "bind1": "5",
+            "bind2": null,
+            "custom": false
+          },
+          "buymenu": {
+            "label": "Open Buy Menu",
+            "bind1": "B",
+            "bind2": null,
+            "custom": false
+          },
+          "+showscores": {
+            "label": "Show Scoreboard",
+            "bind1": "TAB",
+            "bind2": null,
+            "custom": false
+          },
+          "+voicerecord": {
+            "label": "Push to Talk",
+            "bind1": "K",
+            "bind2": null,
+            "custom": false
+          },
+          "player_ping": {
+            "label": "Ping / Mark",
+            "bind1": "MOUSE4",
+            "bind2": null,
+            "custom": false
+          },
+          "+lookatweapon": {
+            "label": "Inspect Weapon",
+            "bind1": "F",
+            "bind2": null,
+            "custom": false
+          },
+          "radio1": {
+            "label": "Radio 1",
+            "bind1": "Z",
+            "bind2": null,
+            "custom": false
+          },
+          "radio2": {
+            "label": "Radio 2",
+            "bind1": "X",
+            "bind2": null,
+            "custom": false
+          },
+          "radio3": {
+            "label": "Radio 3",
+            "bind1": "C",
+            "bind2": null,
+            "custom": false
+          }
+        }
+      }
+    }
+  }
+}

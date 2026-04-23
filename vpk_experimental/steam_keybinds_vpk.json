@@ -1,0 +1,1909 @@
+{
+  "cs2": {
+    "game": "Counter-Strike 2",
+    "labels_source": "VPK",
+    "users": {
+      "1906878197": {
+        "steam_id": "1906878197",
+        "username": "yellowmay2020",
+        "slots": {
+          "slot0": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\1906878197\\730\\local\\cfg\\cs2_user_keys_0_slot0.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          },
+          "slot1": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\1906878197\\730\\local\\cfg\\cs2_user_keys_0_slot1.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          },
+          "slot2": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\1906878197\\730\\local\\cfg\\cs2_user_keys_0_slot2.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          },
+          "slot3": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\1906878197\\730\\local\\cfg\\cs2_user_keys_0_slot3.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          }
+        }
+      },
+      "425351635": {
+        "steam_id": "425351635",
+        "username": "elah",
+        "slots": {
+          "slot0": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\425351635\\730\\local\\cfg\\cs2_user_keys_0_slot0.vcfg",
+            "custom_bind_count": 4,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "ALT",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": true
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "MWHEELUP",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": true
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": true
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": true
+              }
+            ]
+          },
+          "slot1": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\425351635\\730\\local\\cfg\\cs2_user_keys_0_slot1.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          },
+          "slot2": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\425351635\\730\\local\\cfg\\cs2_user_keys_0_slot2.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          },
+          "slot3": {
+            "source_file": "C:\\Program Files (x86)\\Steam\\userdata\\425351635\\730\\local\\cfg\\cs2_user_keys_0_slot3.vcfg",
+            "custom_bind_count": 0,
+            "keybinds": [
+              {
+                "key": "1",
+                "command": "slot1",
+                "label": "Primary Weapon",
+                "custom": false
+              },
+              {
+                "key": "2",
+                "command": "slot2",
+                "label": "Secondary Weapon",
+                "custom": false
+              },
+              {
+                "key": "3",
+                "command": "slot3",
+                "label": "Knife",
+                "custom": false
+              },
+              {
+                "key": "4",
+                "command": "slot4",
+                "label": "Select Grenades/Bomb",
+                "custom": false
+              },
+              {
+                "key": "5",
+                "command": "slot5",
+                "label": "Bomb",
+                "custom": false
+              },
+              {
+                "key": "A",
+                "command": "+moveleft",
+                "label": "Move Left (strafe)",
+                "custom": false
+              },
+              {
+                "key": "B",
+                "command": "buymenu",
+                "label": "Buy Menu",
+                "custom": false
+              },
+              {
+                "key": "C",
+                "command": "radio3",
+                "label": "Report Radio Message",
+                "custom": false
+              },
+              {
+                "key": "CTRL",
+                "command": "+duck",
+                "label": "Duck",
+                "custom": false
+              },
+              {
+                "key": "D",
+                "command": "+moveright",
+                "label": "Move Right (strafe)",
+                "custom": false
+              },
+              {
+                "key": "E",
+                "command": "+use",
+                "label": "Use",
+                "custom": false
+              },
+              {
+                "key": "F",
+                "command": "+lookatweapon",
+                "label": "Inspect Weapon",
+                "custom": false
+              },
+              {
+                "key": "G",
+                "command": "drop",
+                "label": "Drop Weapon",
+                "custom": false
+              },
+              {
+                "key": "K",
+                "command": "+voicerecord",
+                "label": "Use Microphone",
+                "custom": false
+              },
+              {
+                "key": "MOUSE1",
+                "command": "+attack",
+                "label": "Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE2",
+                "command": "+attack2",
+                "label": "Alternate Fire",
+                "custom": false
+              },
+              {
+                "key": "MOUSE4",
+                "command": "player_ping",
+                "label": "Player Ping",
+                "custom": false
+              },
+              {
+                "key": "Q",
+                "command": "lastinv",
+                "label": "Last Weapon Used",
+                "custom": false
+              },
+              {
+                "key": "R",
+                "command": "+reload",
+                "label": "Reload",
+                "custom": false
+              },
+              {
+                "key": "S",
+                "command": "+back",
+                "label": "Move Backward",
+                "custom": false
+              },
+              {
+                "key": "SHIFT",
+                "command": "+sprint",
+                "label": "Walk",
+                "custom": false
+              },
+              {
+                "key": "SPACE",
+                "command": "+jump",
+                "label": "Jump",
+                "custom": false
+              },
+              {
+                "key": "TAB",
+                "command": "+showscores",
+                "label": "Scoreboard",
+                "custom": false
+              },
+              {
+                "key": "W",
+                "command": "+forward",
+                "label": "Move Forward",
+                "custom": false
+              },
+              {
+                "key": "X",
+                "command": "radio2",
+                "label": "Group Radio Message",
+                "custom": false
+              },
+              {
+                "key": "Z",
+                "command": "radio1",
+                "label": "Standard Radio Message",
+                "custom": false
+              }
+            ]
+          }
+        }
+      }
+    }
+  },
+  "dota2": {
+    "game": "Dota 2",
+    "labels_source": "built-in fallback",
+    "users": {
+      "425351635": {
+        "steam_id": "425351635",
+        "username": "elah",
+        "keybind_file": "C:\\Program Files (x86)\\Steam\\userdata\\425351635\\570\\remote\\cfg\\dotakeys_personal.lst",
+        "keybinds": {
+          "AbilityPrimary1": {
+            "key": "Q",
+            "label": "Ability Q"
+          },
+          "AbilityPrimary1AutoCast": {
+            "key": "ALT+q",
+            "label": "Autocast Q"
+          },
+          "AbilityPrimary2": {
+            "key": "W",
+            "label": "Ability W"
+          },
+          "AbilityPrimary2AutoCast": {
+            "key": "ALT+w",
+            "label": "Autocast W"
+          },
+          "AbilityPrimary3": {
+            "key": "E",
+            "label": "Ability E"
+          },
+          "AbilityPrimary3AutoCast": {
+            "key": "ALT+e",
+            "label": "Autocast E"
+          },
+          "AbilitySecondary1": {
+            "key": "G",
+            "label": "Ability D (Extra)"
+          },
+          "AbilitySecondary1AutoCast": {
+            "key": "ALT+g",
+            "label": "Autocast D"
+          },
+          "AbilitySecondary2": {
+            "key": "F",
+            "label": "Ability F (Extra)"
+          },
+          "AbilitySecondary2AutoCast": {
+            "key": "ALT+f",
+            "label": "Autocast F"
+          },
+          "AbilitySecondary2AutoCastAlternate2": {
+            "key": "ALT+2",
+            "label": "AbilitySecondary2AutoCastAlternate2"
+          },
+          "AbilitySecondary2QuickCast": {
+            "key": "2",
+            "label": "Quick Cast F"
+          },
+          "AbilityUltimate": {
+            "key": "R",
+            "label": "Ultimate (R)"
+          },
+          "AbilityUltimateAutoCast": {
+            "key": "ALT+r",
+            "label": "Autocast R"
+          },
+          "ActivateGlyph": {
+            "key": "ALT+C",
+            "label": "Activate Glyph"
+          },
+          "CameraDown": {
+            "key": "DOWNARROW",
+            "label": "Camera Down"
+          },
+          "CameraGrip": {
+            "key": "MOUSE3",
+            "label": "Camera Pan (Hold)"
+          },
+          "CameraLeft": {
+            "key": "LEFTARROW",
+            "label": "Camera Left"
+          },
+          "CameraRight": {
+            "key": "RIGHTARROW",
+            "label": "Camera Right"
+          },
+          "CameraUp": {
+            "key": "UPARROW",
+            "label": "Camera Up"
+          },
+          "ChatGlobal": {
+            "key": "SHIFT+ENTER",
+            "label": "All Chat"
+          },
+          "ChatGlobal2": {
+            "key": "SHIFT+KP_ENTER",
+            "label": "ChatGlobal2"
+          },
+          "ChatTeam": {
+            "key": "ENTER",
+            "label": "Team Chat"
+          },
+          "ChatTeam2": {
+            "key": "KP_ENTER",
+            "label": "ChatTeam2"
+          },
+          "ChatVoiceParty": {
+            "key": "K",
+            "label": "Voice Chat (Party)"
+          },
+          "ChatVoiceTeam": {
+            "key": "L",
+            "label": "Voice Chat (Team)"
+          },
+          "ChatWheel": {
+            "key": "Y",
+            "label": "Chat Wheel"
+          },
+          "ChatWheelCare": {
+            "key": "C",
+            "label": "ChatWheelCare"
+          },
+          "ChatWheelGetBack": {
+            "key": "B",
+            "label": "ChatWheelGetBack"
+          },
+          "ChatWheelGetPush": {
+            "key": "P",
+            "label": "ChatWheelGetPush"
+          },
+          "ChatWheelMissing": {
+            "key": "M",
+            "label": "ChatWheelMissing"
+          },
+          "ChatWheelNeedWards": {
+            "key": "N",
+            "label": "ChatWheelNeedWards"
+          },
+          "ChatWheelStun": {
+            "key": ",",
+            "label": "ChatWheelStun"
+          },
+          "Console": {
+            "key": "\\",
+            "label": "Toggle Console"
+          },
+          "ControlGroup10": {
+            "key": "0",
+            "label": "ControlGroup10"
+          },
+          "ControlGroup4": {
+            "key": "4",
+            "label": "ControlGroup4"
+          },
+          "ControlGroup6": {
+            "key": "6",
+            "label": "ControlGroup6"
+          },
+          "ControlGroup7": {
+            "key": "7",
+            "label": "ControlGroup7"
+          },
+          "ControlGroup8": {
+            "key": "8",
+            "label": "ControlGroup8"
+          },
+          "ControlGroup9": {
+            "key": "9",
+            "label": "ControlGroup9"
+          },
+          "CourierBurst": {
+            "key": "F5",
+            "label": "Courier Speed Boost"
+          },
+          "CourierDeliver": {
+            "key": "MWHEELDOWN",
+            "label": "Courier Deliver"
+          },
+          "CourierSelect": {
+            "key": "F4",
+            "label": "Select Courier"
+          },
+          "CourierShield": {
+            "key": "F6",
+            "label": "Courier Shield"
+          },
+          "Escape": {
+            "key": "ESCAPE",
+            "label": "Escape"
+          },
+          "HeroAttack": {
+            "key": "A",
+            "label": "Attack Move"
+          },
+          "HeroChatWheel": {
+            "key": ".",
+            "label": "HeroChatWheel"
+          },
+          "HeroHold": {
+            "key": "H",
+            "label": "Hold Position"
+          },
+          "HeroSelect": {
+            "key": "1",
+            "label": "Select Hero"
+          },
+          "HeroStop": {
+            "key": "S",
+            "label": "Stop"
+          },
+          "InspectHeroInWorld": {
+            "key": "I",
+            "label": "InspectHeroInWorld"
+          },
+          "Inventory1QuickAutoCast": {
+            "key": "ALT+TAB",
+            "label": "Inventory1QuickAutoCast"
+          },
+          "Inventory1QuickCast": {
+            "key": "TAB",
+            "label": "Item 1 Quick Cast"
+          },
+          "Inventory2QuickAutoCast": {
+            "key": "ALT+x",
+            "label": "Inventory2QuickAutoCast"
+          },
+          "Inventory2QuickCast": {
+            "key": "X",
+            "label": "Item 2 Quick Cast"
+          },
+          "Inventory3QuickAutoCast": {
+            "key": "ALT+MOUSE4",
+            "label": "Inventory3QuickAutoCast"
+          },
+          "Inventory3QuickCast": {
+            "key": "MOUSE4",
+            "label": "Item 3 Quick Cast"
+          },
+          "Inventory4QuickAutoCast": {
+            "key": "ALT+SPACE",
+            "label": "Inventory4QuickAutoCast"
+          },
+          "Inventory4QuickCast": {
+            "key": "SPACE",
+            "label": "Item 4 Quick Cast"
+          },
+          "Inventory6QuickAutoCast": {
+            "key": "ALT+MOUSE5",
+            "label": "Inventory6QuickAutoCast"
+          },
+          "Inventory6QuickCast": {
+            "key": "MOUSE5",
+            "label": "Item 6 Quick Cast"
+          },
+          "InventoryNeutralQuickAutoCast": {
+            "key": "ALT+5",
+            "label": "InventoryNeutralQuickAutoCast"
+          },
+          "InventoryNeutralQuickCast": {
+            "key": "5",
+            "label": "Neutral Item Quick Cast"
+          },
+          "LearnAbilities": {
+            "key": "O",
+            "label": "Level Up Abilities"
+          },
+          "LearnStats": {
+            "key": "U",
+            "label": "LearnStats"
+          },
+          "Pause": {
+            "key": "F9",
+            "label": "Pause"
+          },
+          "PurchaseQuickbuy": {
+            "key": "MWHEELUP",
+            "label": "Buy Quickbuy"
+          },
+          "PurchaseSticky": {
+            "key": "F8",
+            "label": "PurchaseSticky"
+          },
+          "SelectAll": {
+            "key": "3",
+            "label": "Select All Units"
+          },
+          "ShopSlot1": {
+            "key": "1",
+            "label": "ShopSlot1"
+          },
+          "ShopSlot10": {
+            "key": "0",
+            "label": "ShopSlot10"
+          },
+          "ShopSlot11": {
+            "key": "-",
+            "label": "ShopSlot11"
+          },
+          "ShopSlot12": {
+            "key": "=",
+            "label": "ShopSlot12"
+          },
+          "ShopSlot13": {
+            "key": "[",
+            "label": "ShopSlot13"
+          },
+          "ShopSlot14": {
+            "key": "]",
+            "label": "ShopSlot14"
+          },
+          "ShopSlot2": {
+            "key": "2",
+            "label": "ShopSlot2"
+          },
+          "ShopSlot3": {
+            "key": "3",
+            "label": "ShopSlot3"
+          },
+          "ShopSlot4": {
+            "key": "4",
+            "label": "ShopSlot4"
+          },
+          "ShopSlot5": {
+            "key": "5",
+            "label": "ShopSlot5"
+          },
+          "ShopSlot6": {
+            "key": "6",
+            "label": "ShopSlot6"
+          },
+          "ShopSlot7": {
+            "key": "7",
+            "label": "ShopSlot7"
+          },
+          "ShopSlot8": {
+            "key": "8",
+            "label": "ShopSlot8"
+          },
+          "ShopSlot9": {
+            "key": "9",
+            "label": "ShopSlot9"
+          },
+          "ShopTabArcane": {
+            "key": "r",
+            "label": "ShopTabArcane"
+          },
+          "ShopTabArmaments": {
+            "key": "e",
+            "label": "ShopTabArmaments"
+          },
+          "ShopTabArmor": {
+            "key": "f",
+            "label": "ShopTabArmor"
+          },
+          "ShopTabArtifacts": {
+            "key": "h",
+            "label": "ShopTabArtifacts"
+          },
+          "ShopTabAttributes": {
+            "key": "w",
+            "label": "ShopTabAttributes"
+          },
+          "ShopTabBasics": {
+            "key": "a",
+            "label": "ShopTabBasics"
+          },
+          "ShopTabCaster": {
+            "key": "d",
+            "label": "ShopTabCaster"
+          },
+          "ShopTabConsumables": {
+            "key": "q",
+            "label": "ShopTabConsumables"
+          },
+          "ShopTabSearchBox": {
+            "key": "v",
+            "label": "ShopTabSearchBox"
+          },
+          "ShopTabSecret": {
+            "key": "c",
+            "label": "ShopTabSecret"
+          },
+          "ShopTabSidePage1": {
+            "key": "z",
+            "label": "ShopTabSidePage1"
+          },
+          "ShopTabSidePage2": {
+            "key": "x",
+            "label": "ShopTabSidePage2"
+          },
+          "ShopTabSupport": {
+            "key": "s",
+            "label": "ShopTabSupport"
+          },
+          "ShopTabWeapons": {
+            "key": "g",
+            "label": "ShopTabWeapons"
+          },
+          "ShopToggle": {
+            "key": "ALT+D",
+            "label": "Open/Close Shop"
+          },
+          "SpectatorBroadcasterMenu": {
+            "key": "F10",
+            "label": "SpectatorBroadcasterMenu"
+          },
+          "SpectatorCameraDown": {
+            "key": "DOWNARROW",
+            "label": "SpectatorCameraDown"
+          },
+          "SpectatorCameraFocusPlayer10": {
+            "key": "0",
+            "label": "SpectatorCameraFocusPlayer10"
+          },
+          "SpectatorCameraFocusPlayer2": {
+            "key": "2",
+            "label": "SpectatorCameraFocusPlayer2"
+          },
+          "SpectatorCameraFocusPlayer3": {
+            "key": "3",
+            "label": "SpectatorCameraFocusPlayer3"
+          },
+          "SpectatorCameraFocusPlayer4": {
+            "key": "4",
+            "label": "SpectatorCameraFocusPlayer4"
+          },
+          "SpectatorCameraFocusPlayer5": {
+            "key": "5",
+            "label": "SpectatorCameraFocusPlayer5"
+          },
+          "SpectatorCameraFocusPlayer6": {
+            "key": "6",
+            "label": "SpectatorCameraFocusPlayer6"
+          },
+          "SpectatorCameraFocusPlayer7": {
+            "key": "7",
+            "label": "SpectatorCameraFocusPlayer7"
+          },
+          "SpectatorCameraFocusPlayer8": {
+            "key": "8",
+            "label": "SpectatorCameraFocusPlayer8"
+          },
+          "SpectatorCameraFocusPlayer9": {
+            "key": "9",
+            "label": "SpectatorCameraFocusPlayer9"
+          },
+          "SpectatorCameraGrip": {
+            "key": "MOUSE3",
+            "label": "SpectatorCameraGrip"
+          },
+          "SpectatorCameraLeft": {
+            "key": "LEFTARROW",
+            "label": "SpectatorCameraLeft"
+          },
+          "SpectatorCameraRight": {
+            "key": "RIGHTARROW",
+            "label": "SpectatorCameraRight"
+          },
+          "SpectatorCameraSavedPosition1": {
+            "key": "KP_1",
+            "label": "SpectatorCameraSavedPosition1"
+          },
+          "SpectatorCameraUp": {
+            "key": "UPARROW",
+            "label": "SpectatorCameraUp"
+          },
+          "SpectatorChat": {
+            "key": "SHIFT+ENTER",
+            "label": "SpectatorChat"
+          },
+          "SpectatorCoach_ViewToggle": {
+            "key": "SPACE",
+            "label": "SpectatorCoach_ViewToggle"
+          },
+          "SpectatorDecreaseReplaySpeed": {
+            "key": "-",
+            "label": "SpectatorDecreaseReplaySpeed"
+          },
+          "SpectatorDropdown_Buyback": {
+            "key": "i",
+            "label": "SpectatorDropdown_Buyback"
+          },
+          "SpectatorDropdown_Close": {
+            "key": "a",
+            "label": "SpectatorDropdown_Close"
+          },
+          "SpectatorDropdown_Fantasy": {
+            "key": "o",
+            "label": "SpectatorDropdown_Fantasy"
+          },
+          "SpectatorDropdown_Gold": {
+            "key": "t",
+            "label": "SpectatorDropdown_Gold"
+          },
+          "SpectatorDropdown_Gold_Per_Min": {
+            "key": "u",
+            "label": "SpectatorDropdown_Gold_Per_Min"
+          },
+          "SpectatorDropdown_KDA": {
+            "key": "q",
+            "label": "SpectatorDropdown_KDA"
+          },
+          "SpectatorDropdown_Lasthits_Denies": {
+            "key": "w",
+            "label": "SpectatorDropdown_Lasthits_Denies"
+          },
+          "SpectatorDropdown_Level": {
+            "key": "e",
+            "label": "SpectatorDropdown_Level"
+          },
+          "SpectatorDropdown_NetWorth": {
+            "key": "y",
+            "label": "SpectatorDropdown_NetWorth"
+          },
+          "SpectatorDropdown_Sort": {
+            "key": "s",
+            "label": "SpectatorDropdown_Sort"
+          },
+          "SpectatorDropdown_XP_Per_Min": {
+            "key": "r",
+            "label": "SpectatorDropdown_XP_Per_Min"
+          },
+          "SpectatorFOWDire": {
+            "key": "F3",
+            "label": "SpectatorFOWDire"
+          },
+          "SpectatorFOWRadient": {
+            "key": "F2",
+            "label": "SpectatorFOWRadient"
+          },
+          "SpectatorHeroSelect": {
+            "key": "1",
+            "label": "SpectatorHeroSelect"
+          },
+          "SpectatorIncreaseReplaySpeed": {
+            "key": "=",
+            "label": "SpectatorIncreaseReplaySpeed"
+          },
+          "SpectatorPause": {
+            "key": "F9",
+            "label": "SpectatorPause"
+          },
+          "SpectatorScoreboard": {
+            "key": "`",
+            "label": "SpectatorScoreboard"
+          },
+          "SpectatorStatsFantasy": {
+            "key": "F8",
+            "label": "SpectatorStatsFantasy"
+          },
+          "SpectatorStatsGold": {
+            "key": "F6",
+            "label": "SpectatorStatsGold"
+          },
+          "SpectatorStatsHarvest": {
+            "key": "F4",
+            "label": "SpectatorStatsHarvest"
+          },
+          "SpectatorStatsItem": {
+            "key": "F5",
+            "label": "SpectatorStatsItem"
+          },
+          "SpectatorStatsXP": {
+            "key": "F7",
+            "label": "SpectatorStatsXP"
+          },
+          "TalentUpgradeAttribute": {
+            "key": "3",
+            "label": "TalentUpgradeAttribute"
+          },
+          "TalentUpgradeStatLeft": {
+            "key": "1",
+            "label": "TalentUpgradeStatLeft"
+          },
+          "TalentUpgradeStatRight": {
+            "key": "2",
+            "label": "TalentUpgradeStatRight"
+          }
+        }
+      }
+    }
+  }
+}

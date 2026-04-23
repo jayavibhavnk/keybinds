@@ -1,0 +1,3737 @@
+{
+  "11b1b91a-5489-5222-a50a-55144a9fc65c-ap": {
+    "account_id": "11b1b91a-5489-5222-a50a-55144a9fc65c-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "1aac8766-aead-568d-ba6c-fcd328594e28-ap": {
+    "account_id": "1aac8766-aead-568d-ba6c-fcd328594e28-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": true,
+        "bind0": "V"
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton2"
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton"
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": true,
+        "bind0": "E"
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": true,
+        "bind0": "U"
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": true,
+        "bind0": "Five"
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": true,
+        "bind0": "MiddleMouseButton"
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": true,
+        "bind0": "T"
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleMouseCursor": {
+        "label": "ToggleMouseCursor",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "OpenCommMenu": {
+        "label": "OpenCommMenu",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": "H"
+      }
+    }
+  },
+  "1f5fafa1-4d78-5878-bf2b-d803bd4390be-na": {
+    "account_id": "1f5fafa1-4d78-5878-bf2b-d803bd4390be-na",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "2f8bdf77-017c-5f20-90bd-4f56e1b9ce9a-na": {
+    "account_id": "2f8bdf77-017c-5f20-90bd-4f56e1b9ce9a-na",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "371e775f-9138-5f3d-a7cf-a6fb3d0a6482-ap": {
+    "account_id": "371e775f-9138-5f3d-a7cf-a6fb3d0a6482-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "41efe7a8-f4ed-5e02-a60d-6379dc71f019-ap": {
+    "account_id": "41efe7a8-f4ed-5e02-a60d-6379dc71f019-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "5662e8e7-8581-5ab6-929e-5145fec8ff97-ap": {
+    "account_id": "5662e8e7-8581-5ab6-929e-5145fec8ff97-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "C",
+        "bind2": null,
+        "custom": true,
+        "bind0": "LeftAlt"
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "E",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton2"
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton2"
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton2"
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": true,
+        "bind0": "MiddleMouseButton"
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": true,
+        "bind0": "V"
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": true,
+        "bind0": "T"
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": true,
+        "bind0": "Z"
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton"
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": true,
+        "bind0": "Six"
+      },
+      "Activate_Primary": {
+        "label": "Activate_Primary",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "Activate_Secondary": {
+        "label": "Activate_Secondary",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "ToggleMouseCursor": {
+        "label": "ToggleMouseCursor",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "ShowExtendedInfo": {
+        "label": "ShowExtendedInfo",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      }
+    }
+  },
+  "5b994641-23f8-51b9-894f-0ad86c321918-ap": {
+    "account_id": "5b994641-23f8-51b9-894f-0ad86c321918-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true,
+        "bind0": "C"
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": true,
+        "bind0": "F"
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": true,
+        "bind0": "MiddleMouseButton"
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenMegamap": {
+        "label": "OpenMegamap",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      }
+    }
+  },
+  "5c06b217-3578-508c-a3be-f7476e6528d4-ap": {
+    "account_id": "5c06b217-3578-508c-a3be-f7476e6528d4-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "63876a16-a333-50af-a281-47b441040ded-ap": {
+    "account_id": "63876a16-a333-50af-a281-47b441040ded-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "63909ea0-3e9f-51af-a391-eb8194284b0f-ap": {
+    "account_id": "63909ea0-3e9f-51af-a391-eb8194284b0f-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true,
+        "bind0": "F"
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true,
+        "bind0": "F"
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true,
+        "bind0": "E"
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": true,
+        "bind0": "V"
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": true,
+        "bind0": "L"
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": true,
+        "bind0": "Q"
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": true,
+        "bind0": "MiddleMouseButton"
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": true,
+        "bind0": "T"
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": true,
+        "bind0": "ThumbMouseButton"
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleMouseCursor": {
+        "label": "ToggleMouseCursor",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      },
+      "ShowExtendedInfo": {
+        "label": "ShowExtendedInfo",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      }
+    }
+  },
+  "86dcc2b5-9fd0-51ff-9af0-97e8e1578340-ap": {
+    "account_id": "86dcc2b5-9fd0-51ff-9af0-97e8e1578340-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "b8128b60-f826-531a-9a4f-c3a2a005a5b6-ap": {
+    "account_id": "b8128b60-f826-531a-9a4f-c3a2a005a5b6-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true,
+        "bind0": "LeftShift"
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": true,
+        "bind0": "Semicolon"
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenCommTree2": {
+        "label": "OpenCommTree2",
+        "bind1": null,
+        "bind2": null,
+        "custom": true,
+        "bind0": null
+      }
+    }
+  },
+  "c9eebd42-d5f1-5878-b6b6-1dbd6a6d9772-ap": {
+    "account_id": "c9eebd42-d5f1-5878-b6b6-1dbd6a6d9772-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "d1f012f4-6852-5018-933a-4c5388fc0ace-ap": {
+    "account_id": "d1f012f4-6852-5018-933a-4c5388fc0ace-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  },
+  "f2d065e5-1ee7-525a-8e49-b1ad0306cfa6-ap": {
+    "account_id": "f2d065e5-1ee7-525a-8e49-b1ad0306cfa6-ap",
+    "keybinds": {
+      "MoveForward": {
+        "label": "Move Forward",
+        "bind1": "W",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveBackward": {
+        "label": "Move Backward",
+        "bind1": "S",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveLeft": {
+        "label": "Strafe Left",
+        "bind1": "A",
+        "bind2": null,
+        "custom": false
+      },
+      "MoveRight": {
+        "label": "Strafe Right",
+        "bind1": "D",
+        "bind2": null,
+        "custom": false
+      },
+      "Jump": {
+        "label": "Jump",
+        "bind1": "SpaceBar",
+        "bind2": null,
+        "custom": false
+      },
+      "Crouch": {
+        "label": "Crouch",
+        "bind1": "LeftControl",
+        "bind2": null,
+        "custom": false
+      },
+      "Walk": {
+        "label": "Walk",
+        "bind1": "LeftShift",
+        "bind2": null,
+        "custom": false
+      },
+      "PrimaryFire": {
+        "label": "Shoot",
+        "bind1": "LeftMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "AltFire": {
+        "label": "ADS",
+        "bind1": "RightMouseButton",
+        "bind2": null,
+        "custom": false
+      },
+      "Reload": {
+        "label": "Reload",
+        "bind1": "R",
+        "bind2": null,
+        "custom": false
+      },
+      "Interact": {
+        "label": "Interact / Plant",
+        "bind1": "F",
+        "bind2": null,
+        "custom": false
+      },
+      "DropEquipment": {
+        "label": "Drop Weapon",
+        "bind1": "G",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipPrimaryWeapon": {
+        "label": "Equip Primary",
+        "bind1": "1",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSecondaryWeapon": {
+        "label": "Equip Secondary",
+        "bind1": "2",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipMelee": {
+        "label": "Equip Knife",
+        "bind1": "3",
+        "bind2": null,
+        "custom": false
+      },
+      "EquipSpike": {
+        "label": "Equip Spike",
+        "bind1": "4",
+        "bind2": null,
+        "custom": false
+      },
+      "QuickEquipBestGun": {
+        "label": "Quick Equip Best",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ability1": {
+        "label": "Ability 1",
+        "bind1": "ThumbMouseButton",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability2": {
+        "label": "Ability 2",
+        "bind1": "ThumbMouseButton2",
+        "bind2": null,
+        "custom": true
+      },
+      "Activate_Ability3": {
+        "label": "Ability 3",
+        "bind1": "E",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_GrenadeAbility": {
+        "label": "Grenade Ability",
+        "bind1": "C",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_UltimateAbility": {
+        "label": "Ultimate",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "Activate_Ultimate": {
+        "label": "Ultimate (alt)",
+        "bind1": "X",
+        "bind2": null,
+        "custom": false
+      },
+      "OpenBuyMenu": {
+        "label": "Buy Menu",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowScoreboard": {
+        "label": "Scoreboard",
+        "bind1": "Tab",
+        "bind2": null,
+        "custom": false
+      },
+      "ShowMap": {
+        "label": "Map",
+        "bind1": "M",
+        "bind2": null,
+        "custom": false
+      },
+      "Ping": {
+        "label": "Ping",
+        "bind1": "Z",
+        "bind2": null,
+        "custom": false
+      },
+      "PingMenu": {
+        "label": "Ping Wheel",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "PushToTalk": {
+        "label": "Push-to-Talk",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_TeamPTTAction": {
+        "label": "Team Voice PTT",
+        "bind1": "B",
+        "bind2": null,
+        "custom": false
+      },
+      "Spray": {
+        "label": "Spray",
+        "bind1": "T",
+        "bind2": null,
+        "custom": false
+      },
+      "Inspect": {
+        "label": "Inspect Weapon",
+        "bind1": "Y",
+        "bind2": null,
+        "custom": false
+      },
+      "ToggleZoomLevel": {
+        "label": "Toggle Zoom",
+        "bind1": "V",
+        "bind2": null,
+        "custom": false
+      },
+      "Ghost": {
+        "label": "Ghost (spectate)",
+        "bind1": "F1",
+        "bind2": null,
+        "custom": false
+      },
+      "CommWheelIndex": {
+        "label": "Comm Wheel",
+        "bind1": "F2",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyPTTAction": {
+        "label": "Party Voice PTT",
+        "bind1": "Slash",
+        "bind2": null,
+        "custom": false
+      },
+      "VOICE_PartyClutchMuteAction": {
+        "label": "Party Clutch Mute",
+        "bind1": "None",
+        "bind2": null,
+        "custom": false
+      }
+    }
+  }
+}

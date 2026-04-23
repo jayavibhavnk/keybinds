@@ -1,0 +1,170 @@
+{
+  "425351635": {
+    "steam_id": "425351635",
+    "keybinds": {
+      "camera_up": {
+        "label": "Camera Up",
+        "key": "UPARROW",
+        "custom": false
+      },
+      "camera_down": {
+        "label": "Camera Down",
+        "key": "DOWNARROW",
+        "custom": false
+      },
+      "camera_left": {
+        "label": "Camera Left",
+        "key": "LEFTARROW",
+        "custom": false
+      },
+      "camera_right": {
+        "label": "Camera Right",
+        "key": "RIGHTARROW",
+        "custom": false
+      },
+      "+dota_camera_follow": {
+        "label": "Follow Hero",
+        "key": "SPACE",
+        "custom": true
+      },
+      "dota_ability_execute 0": {
+        "label": "Ability Q",
+        "key": "q",
+        "custom": false
+      },
+      "dota_ability_execute 1": {
+        "label": "Ability W",
+        "key": "w",
+        "custom": false
+      },
+      "dota_ability_execute 2": {
+        "label": "Ability E",
+        "key": "e",
+        "custom": false
+      },
+      "dota_ability_execute 3": {
+        "label": "Ability R",
+        "key": "r",
+        "custom": false
+      },
+      "dota_ability_execute 4": {
+        "label": "Ability D",
+        "key": "d",
+        "custom": false
+      },
+      "dota_ability_execute 5": {
+        "label": "Ability F",
+        "key": "f",
+        "custom": false
+      },
+      "dota_item_execute 0": {
+        "label": "Item Slot 1",
+        "key": "z",
+        "custom": false
+      },
+      "dota_item_execute 1": {
+        "label": "Item Slot 2",
+        "key": "x",
+        "custom": false
+      },
+      "dota_item_execute 2": {
+        "label": "Item Slot 3",
+        "key": "c",
+        "custom": false
+      },
+      "dota_item_execute 3": {
+        "label": "Item Slot 4",
+        "key": "BUTTON_5",
+        "custom": false
+      },
+      "dota_item_execute 4": {
+        "label": "Item Slot 5",
+        "key": "BUTTON_6",
+        "custom": false
+      },
+      "dota_item_execute 5": {
+        "label": "Item Slot 6",
+        "key": "v",
+        "custom": false
+      },
+      "+attack": {
+        "label": "Attack",
+        "key": "MOUSE1",
+        "custom": false
+      },
+      "+attack2": {
+        "label": "Attack Move",
+        "key": "MOUSE2",
+        "custom": false
+      },
+      "dota_pause": {
+        "label": "Pause",
+        "key": "F9",
+        "custom": false
+      },
+      "dota_shop_toggle": {
+        "label": "Shop",
+        "key": "b",
+        "custom": false
+      },
+      "+showscores": {
+        "label": "Scoreboard",
+        "key": "TAB",
+        "custom": false
+      },
+      "say_team": {
+        "label": "Team Chat",
+        "key": "ENTER",
+        "custom": false
+      },
+      "toggleconsole": {
+        "label": "Console",
+        "key": "\\",
+        "custom": true
+      },
+      "dota_select_all": {
+        "label": "Select All Units",
+        "key": "F1",
+        "custom": false
+      },
+      "dota_player_courier_burst": {
+        "label": "Courier Burst",
+        "key": "F",
+        "custom": false
+      },
+      "+voicerecord": {
+        "label": "Voice Chat",
+        "key": "v",
+        "custom": false
+      },
+      "dota_glyph": {
+        "label": "Glyph",
+        "key": "F4",
+        "custom": false
+      },
+      "dota_scan": {
+        "label": "Scan",
+        "key": "F5",
+        "custom": false
+      }
+    },
+    "settings": {
+      "Name": "ARROW",
+      "Version": "12",
+      "AlgorithmicUpdateVersion": "8",
+      "UseHeroBindings": "0",
+      "LinkPlayerToSpectator": "1",
+      "Key": "3",
+      "Modifier": "ALT",
+      "Mode": "-1",
+      "PanelParent": "page2",
+      "PerUnitKeybinds": "0"
+    },
+    "slots": {
+      "slot0": {
+        "toggleconsole": "\\",
+        "+dota_camera_follow": "SPACE"
+      }
+    }
+  }
+}
